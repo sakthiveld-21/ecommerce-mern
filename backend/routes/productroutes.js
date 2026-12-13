@@ -11,7 +11,7 @@ const {
 } = require("../controllers/productcontroller");
 
 const { protect, adminOnly } = require("../middleware/authMiddleware");
-const upload = require("../middleware/uploadmiddleware");
+const upload = require("../middleware/uploadMiddleware");
 
 // Public routes
 router.get("/", getProducts);
