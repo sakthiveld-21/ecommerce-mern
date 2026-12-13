@@ -13,15 +13,17 @@ import {
 
 import Layout from "./components/layout";
 
-import Home from "./pages/Home";
+import Home from "./pages/home";
 import ProductDetails from "./pages/productdetails";
 import Auth from "./pages/auth";
 import Cart from "./pages/cart";
 import Checkout from "./pages/checkout";
 import Orders from "./pages/orders";
 import Admin from "./pages/admin";
-import Profile from "./pages/Profile";
+import Profile from "./pages/profile";
 import NotFound from "./pages/notfound";
+
+
 
 function ProtectedRoute({ children }) {
   const { user } = useStore();
